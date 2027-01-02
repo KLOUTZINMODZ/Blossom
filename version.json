@@ -1,0 +1,8 @@
+{
+    "versionCode":  15,
+    "versionName":  "2.11",
+    "mandatory":  true,
+    "apkUrl":  "https://raw.githubusercontent.com/KLOUTZINMODZ/Blossom/main/Blossom.apk",
+    "sha256":  "43e51654e5f73d2ef58266e67c519ea28511f384365fd7d0ddda6081c6c79186",
+    "oQueHaDeNovo":  "Bloqueio automático de status em grupos e correções visuais"
+}
